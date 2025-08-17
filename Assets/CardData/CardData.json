@@ -1,0 +1,108 @@
+{
+    "sane_cards": [
+        {
+            "value": 1,
+            "name": "Investigators",
+            "description": "Name a number other than 1 and choose another player. If they have that number in their hand, they are knocked out of the round.",
+            "quantity": 5
+        },
+        {
+            "value": 2,
+            "name": "Cats of Ulthar",
+            "description": "Choose another player. Look at their hand.",
+            "quantity": 2
+        },
+        {
+            "value": 3,
+            "name": "Great Race of Yith",
+            "description": "Choose another player. You secretly compare hands with them. The player with the lower number is knocked out of the round.",
+            "quantity": 2
+        },
+        {
+            "value": 4,
+            "name": "Elder Sign",
+            "description": "You cannot be chosen as part of the effects of other players' cards until the start of your next turn.",
+            "quantity": 2
+        },
+        {
+            "value": 5,
+            "name": "Professor Henry Armitage",
+            "description": "Choose any player. They must discard their hand and draw a new card.",
+            "quantity": 2
+        },
+        {
+            "value": 6,
+            "name": "Randolph Carter",
+            "description": "Choose another player. You trade hands with them.",
+            "quantity": 1
+        },
+        {
+            "value": 7,
+            "name": "The Silver Key",
+            "description": "You must discard this card if you ever have another card with a number higher than a 4 in your hand.",
+            "quantity": 1
+        },
+        {
+            "value": 8,
+            "name": "The Necronomicon",
+            "description": "If you discard this card, you are immediately knocked out of the round.",
+            "quantity": 1
+        }
+    ],
+    "insane_cards": [
+        {
+            "value": 0,
+            "name": "Mi-Go Braincase",
+            "description": "You are knocked out of the round",
+            "quantity": 0
+        },
+        {
+            "value": 1,
+            "name": "Deep Ones",
+            "description": "Choose another player. If they have a 1 in their hand, they are knocked out of the round. If they don't, use the Sane effect of this card against them.",
+            "quantity": 1
+        },
+        {
+            "value": 2,
+            "name": "Golden Mead",
+            "description": "Choose another player. Look at their hand. Draw a card, then discard a card.",
+            "quantity": 1
+        },
+        {
+            "value": 3,
+            "name": "Hound of Tindalos",
+            "description": "Choose another player. If they are not Insane, they are knocked out of the round.",
+            "quantity": 1
+        },
+        {
+            "value": 4,
+            "name": "Liber Ivonis",
+            "description": "You cannot be knocked out until the end of the round.",
+            "quantity": 1
+        },
+        {
+            "value": 5,
+            "name": "Mi-Go",
+            "description": "Choose another player. Add their hand to yours. They add the Mi-Go Braincase to their hand. Then, discard a card.",
+            "quantity": 1
+        },
+        {
+            "value": 6,
+            "name": "Nyarlathotep",
+            "description": "Collect the hands of all the other players. Give each of them one card of your choice back.",
+            "quantity": 1
+        },
+        {
+            "value": 7,
+            "name": "The Shining Trapezohedron",
+            "description": "If you ever have another card with a number higher than 4 in your hand, you win the round.",
+            "quantity": 1
+        },
+        {
+            "value": 8,
+            "name": "Cthulhu",
+            "description": "If you have 2 or more Insanity cards in your discard pile, you win the game. If you don't, you are knocked out of the round.",
+            "quantity": 1
+        }
+    ]
+}
